@@ -75,6 +75,24 @@ export type TInputFieldExample = z.infer<typeof inputFieldExampleSchema>;
 const validCountries = ["us", "uk", "ca", "au"] as const;
 const validRoles = ["developer", "designer", "manager", "analyst"] as const;
 const validExperience = ["junior", "mid", "senior"] as const;
+const validFrameworks = [
+  "next",
+  "remix",
+  "nuxt",
+  "sveltekit",
+  "astro",
+  "angular",
+  "solid",
+] as const;
+const validSkills = [
+  "react",
+  "typescript",
+  "node",
+  "python",
+  "go",
+  "rust",
+  "sql",
+] as const;
 
 export const selectItemExampleSchema = z.object({
   country: z
@@ -95,6 +113,16 @@ export const selectItemExampleSchema = z.object({
     .refine((val) => validExperience.includes(val as any), {
       message: "Invalid experience level",
     }),
+  framework: z
+    .string({ message: "Framework is required" })
+    .min(1, "Framework is required")
+    .refine((val) => validFrameworks.includes(val as any), {
+      message: "Invalid framework",
+    }),
+  skills: z
+    .array(z.enum(validSkills))
+    .min(1, "Select at least one skill")
+    .max(5, "You can select up to 5 skills"),
 });
 
 export type TSelectItemExample = z.infer<typeof selectItemExampleSchema>;
@@ -111,6 +139,28 @@ export const checkboxExampleSchema = z.object({
 });
 
 export type TCheckboxExample = z.infer<typeof checkboxExampleSchema>;
+
+const planValues = ["free", "pro", "enterprise"] as const;
+const interestValues = ["design", "development", "marketing", "sales"] as const;
+
+export const moreFieldsSchema = z.object({
+  bio: z
+    .string()
+    .min(10, "Bio must be at least 10 characters")
+    .max(300, "Bio must be 300 characters or less"),
+  plan: z
+    .string({ message: "Please select a plan" })
+    .min(1, "Please select a plan")
+    .refine((val) => planValues.includes(val as any), {
+      message: "Invalid plan",
+    }),
+  interests: z
+    .array(z.enum(interestValues))
+    .min(1, "Select at least one interest"),
+  marketingEmails: z.boolean(),
+});
+
+export type TMoreFields = z.infer<typeof moreFieldsSchema>;
 
 export const loginSchema = z.object({
   email: z.string().refine((val) => val.includes("@"), {

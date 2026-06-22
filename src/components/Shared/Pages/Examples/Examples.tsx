@@ -16,6 +16,8 @@ import CheckboxExample from "./CheckboxExample";
 import CheckboxExampleCode from "./CheckboxExampleCode";
 import InputFieldArrayExample from "./InputFieldArrayExample";
 import InputFieldArrayExampleCode from "./InputFieldArrayExampleCode";
+import MoreFieldsExample from "./MoreFieldsExample";
+import MoreFieldsExampleCode from "./MoreFieldsExampleCode";
 
 const Examples = () => {
   const [activeTab, setActiveTab] = useState<"preview" | "code">("preview");
@@ -30,7 +32,7 @@ const Examples = () => {
     },
     {
       title: "Select Item",
-      description: "Form with only select fields",
+      description: "Select, searchable combobox and multi-select",
       preview: <SelectItemExample />,
       code: <SelectItemExampleCode />,
     },
@@ -63,6 +65,12 @@ const Examples = () => {
       description: "Dynamic array field with text and numbers",
       preview: <InputFieldArrayExample />,
       code: <InputFieldArrayExampleCode />,
+    },
+    {
+      title: "Textarea, Radio & Switch",
+      description: "Textarea, radio group, checkbox group and switch",
+      preview: <MoreFieldsExample />,
+      code: <MoreFieldsExampleCode />,
     },
   ];
 
