@@ -49,7 +49,8 @@ const steps: { title: string; body: ReactNode }[] = [
           Skip this if your project already uses shadcn/ui. It sets up Tailwind
           CSS, the <InlineCode>@/</InlineCode> import alias and{" "}
           <InlineCode>lib/utils.ts</InlineCode>, all of which the generated
-          components rely on.
+          components rely on. Both component libraries shadcn offers, Base UI
+          (the default) and Radix, are supported.
         </p>
       </>
     ),
