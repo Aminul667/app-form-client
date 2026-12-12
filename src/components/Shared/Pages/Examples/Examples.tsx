@@ -148,12 +148,9 @@ const Examples = () => {
                   {currentExample.preview}
                 </div>
               ) : (
-                <div className="p-6 bg-slate-900 overflow-x-auto min-h-125">
-                  <pre className="text-sm leading-relaxed">
-                    <code className="text-slate-300 font-mono">
-                      {currentExample.code}
-                    </code>
-                  </pre>
+                // CodeBlock renders its own <pre>, so this must not be a <pre>/<code>
+                <div className="p-6 bg-slate-900 overflow-x-auto min-h-125 text-sm leading-relaxed text-slate-300 font-mono">
+                  {currentExample.code}
                 </div>
               )}
             </div>

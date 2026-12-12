@@ -1,7 +1,7 @@
 import CodeExample from "@/components/Shared/Pages/Home/CodeExample";
 import Features from "@/components/Shared/Pages/Home/Features";
 import Hero from "@/components/Shared/Pages/Home/Hero";
-import Instalation from "@/components/Shared/Pages/Home/Instalation";
+import Installation from "@/components/Shared/Pages/Home/Installation";
 
 export default function Home() {
   return (
@@ -9,7 +9,7 @@ export default function Home() {
       <Hero />
       <CodeExample />
       <Features />
-      <Instalation />
+      <Installation />
     </div>
   );
 }
