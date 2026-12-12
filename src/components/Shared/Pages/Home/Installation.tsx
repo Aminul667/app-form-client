@@ -93,13 +93,19 @@ const steps: { title: string; body: ReactNode }[] = [
     title: "Add components as needed",
     body: (
       <>
-        <Command tool="npx app-form add" args="app-input-field" />
+        <Command tool="npx app-form add" args="app-input-field app-textarea" />
         <p className="text-sm text-slate-600">
           Files are copied into <InlineCode>components/app-form/</InlineCode>{" "}
           (or <InlineCode>src/components/app-form/</InlineCode>) and are yours to
           edit. The core <InlineCode>app-form</InlineCode> is added
-          automatically, and existing files are never overwritten. Or install
-          everything at once with <InlineCode>npx app-form init</InlineCode>.
+          automatically. Or install everything at once with{" "}
+          <InlineCode>npx app-form init</InlineCode>.
+        </p>
+        <p className="text-sm text-slate-600">
+          Existing files are kept. To update them after upgrading app-form, add{" "}
+          <InlineCode>--overwrite</InlineCode>: files that differ from the
+          template (including the shared core and types) are replaced, and local
+          edits are lost.
         </p>
       </>
     ),
