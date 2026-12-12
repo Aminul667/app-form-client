@@ -8,7 +8,7 @@ import { z } from "zod";
 import { useState } from "react";
 import { UseFormReturn } from "react-hook-form";
 
-// Define schema for testing the array field
+// Schema for the array fields
 const arrayFieldSchema = z.object({
   tags: z
     .array(

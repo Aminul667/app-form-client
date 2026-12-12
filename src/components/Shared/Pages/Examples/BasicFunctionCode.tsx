@@ -190,10 +190,10 @@ const BasicFunction = () => {
                   <div className="flex flex-col items-center gap-2">
                     <Upload className="w-10 h-10" />
                     <span className="font-medium">
-                      Drop files or click to browse test
+                      Drop files or click to browse
                     </span>
                     <span className="text-sm">
-                      Supported: PNG/JPG · up to {maxFileSizeMB}MB each test
+                      Supported: PNG/JPG · up to {maxFileSizeMB}MB each
                     </span>
                   </div>
                 )}

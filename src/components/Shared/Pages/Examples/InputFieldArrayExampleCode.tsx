@@ -1,7 +1,7 @@
 import CodeBlock from "../../CodeBlock/CodeBlock";
 
 const zodInputFieldArraySchema = `
-// Define schema for testing the array field
+// Schema for the array fields
 const arrayFieldSchema = z.object({
   tags: z
     .array(
