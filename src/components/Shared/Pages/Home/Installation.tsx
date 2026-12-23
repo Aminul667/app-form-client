@@ -12,13 +12,14 @@ const components = [
   { name: "app-select-item", description: "Select dropdown" },
   { name: "app-combobox", description: "Searchable single select" },
   { name: "app-multi-select", description: "Searchable multi select with chips" },
+  { name: "app-date-picker", description: "Date or date range picker" },
   { name: "app-file-uploader", description: "File / image upload with previews" },
   { name: "app-input-field-array", description: "Dynamic list of inputs" },
 ];
 
 // Union of every `shadcn` entry in the registry
 const allShadcnComponents =
-  "input label checkbox select textarea switch radio-group popover command button";
+  "input label checkbox select textarea switch radio-group popover command button calendar";
 
 const Command = ({ tool, args }: { tool: string; args?: string }) => (
   <div className="bg-slate-900 text-white rounded-lg px-4 py-3 font-mono text-sm overflow-x-auto whitespace-nowrap">

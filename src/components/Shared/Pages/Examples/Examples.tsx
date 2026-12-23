@@ -18,6 +18,8 @@ import InputFieldArrayExample from "./InputFieldArrayExample";
 import InputFieldArrayExampleCode from "./InputFieldArrayExampleCode";
 import MoreFieldsExample from "./MoreFieldsExample";
 import MoreFieldsExampleCode from "./MoreFieldsExampleCode";
+import DatePickerExample from "./DatePickerExample";
+import DatePickerExampleCode from "./DatePickerExampleCode";
 
 const Examples = () => {
   const [activeTab, setActiveTab] = useState<"preview" | "code">("preview");
@@ -71,6 +73,12 @@ const Examples = () => {
       description: "Textarea, radio group, checkbox group and switch",
       preview: <MoreFieldsExample />,
       code: <MoreFieldsExampleCode />,
+    },
+    {
+      title: "Date Picker",
+      description: "Single date, date of birth and date range",
+      preview: <DatePickerExample />,
+      code: <DatePickerExampleCode />,
     },
   ];
 

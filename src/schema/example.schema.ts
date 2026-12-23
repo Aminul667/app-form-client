@@ -173,3 +173,29 @@ export const loginSchema = z.object({
 });
 
 export type TLoginFormValue = z.infer<typeof loginSchema>;
+
+const startOfToday = () => {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  return today;
+};
+
+export const datePickerExampleSchema = z.object({
+  birthDate: z
+    .date({ message: "Date of birth is required" })
+    .max(new Date(), "Date of birth can't be in the future"),
+  appointment: z
+    .date({ message: "Pick an appointment date" })
+    .refine((date) => date >= startOfToday(), "Appointment must be in the future"),
+  trip: z.object({
+    dates: z.object(
+      {
+        from: z.date({ message: "Pick a start date" }),
+        to: z.date({ message: "Pick an end date" }),
+      },
+      { message: "Pick your travel dates" }
+    ),
+  }),
+});
+
+export type TDatePickerExample = z.infer<typeof datePickerExampleSchema>;
