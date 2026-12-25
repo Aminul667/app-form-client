@@ -133,6 +133,40 @@ export const componentDocs: ComponentDoc[] = [
     ],
   },
   {
+    slug: "password-field",
+    registryName: "app-password-field",
+    title: "Password Field",
+    component: "AppPasswordField",
+    description: "Password input with a show/hide button and an optional checklist that ticks off as you type.",
+    shadcn: ["input", "label"],
+    external: ["lucide-react"],
+    value: "string",
+    usage: `<AppPasswordField
+  name="password"
+  label="Password"
+  control={control}
+  errors={errors}
+/>`,
+    notes: [
+      "On sign-up and change-password forms, set `autoComplete=\"new-password\"` so password managers suggest a new password instead of filling the old one.",
+      "`requirements` only displays the rules. Enforce them in your schema too; the demo's Code tab shows one list driving both.",
+    ],
+    props: [
+      name,
+      control,
+      errors(),
+      label,
+      placeholder(),
+      { name: "autoComplete", type: '"current-password" | "new-password" | "off"', default: '"current-password"', description: "Tells password managers whether to fill or suggest a password." },
+      { name: "requirements", type: "PasswordRequirement[]", description: "Checklist under the field, as `{ label, test }` objects. `test` gets the password and returns `true` when the rule is met." },
+      isDisabled,
+      cls("containerClass", "the wrapper"),
+      cls("labelClass", "the label"),
+      cls("inputClass", "the input"),
+      cls("requirementsClass", "the checklist"),
+    ],
+  },
+  {
     slug: "textarea",
     registryName: "app-textarea",
     title: "Textarea",

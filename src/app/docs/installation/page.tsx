@@ -55,7 +55,7 @@ export default function InstallationPage() {
           <CommandTabs command="npm install react-hook-form zod @hookform/resolvers lucide-react" />
           <p>
             Requires Zod v4. <code>lucide-react</code> provides the icons in the
-            combobox, multi-select, date picker, file uploader and field array.
+            password field, combobox, multi-select, date picker, file uploader and field array.
           </p>
         </Step>
 

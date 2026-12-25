@@ -8,6 +8,7 @@ import {
   CircleDot,
   Code2,
   FileCheck2,
+  KeyRound,
   Layers,
   ListChecks,
   ListPlus,
@@ -31,6 +32,7 @@ import { componentDocs } from "@/lib/docs";
 
 const icons: Record<string, LucideIcon> = {
   "input-field": TextCursorInput,
+  "password-field": KeyRound,
   textarea: AlignLeft,
   checkbox: SquareCheck,
   "checkbox-group": ListChecks,

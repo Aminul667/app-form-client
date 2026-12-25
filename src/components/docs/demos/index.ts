@@ -7,6 +7,7 @@ import FileUploaderDemo from "./file-uploader";
 import InputFieldDemo from "./input-field";
 import InputFieldArrayDemo from "./input-field-array";
 import MultiSelectDemo from "./multi-select";
+import PasswordFieldDemo from "./password-field";
 import RadioGroupDemo from "./radio-group";
 import SelectDemo from "./select";
 import SwitchDemo from "./switch";
@@ -15,6 +16,7 @@ import TextareaDemo from "./textarea";
 /** Live demo for each component page, keyed by slug. */
 export const demos: Record<string, ComponentType> = {
   "input-field": InputFieldDemo,
+  "password-field": PasswordFieldDemo,
   textarea: TextareaDemo,
   checkbox: CheckboxDemo,
   "checkbox-group": CheckboxGroupDemo,
