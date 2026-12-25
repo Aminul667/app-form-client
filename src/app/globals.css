@@ -123,3 +123,45 @@
     @apply bg-background text-foreground;
   }
 }
+
+html {
+  scroll-padding-top: 4.5rem;
+}
+
+/* Long-form docs text. Blocks that style themselves opt out with .not-prose */
+@layer components {
+  .docs-prose {
+    @apply text-[15px] leading-7 text-zinc-700;
+  }
+  .docs-prose > * + * {
+    @apply mt-4;
+  }
+  .docs-prose :where(h2):not(:where(.not-prose *)) {
+    @apply mt-12 mb-4 border-b border-zinc-200 pb-2 text-2xl font-semibold tracking-tight text-zinc-950 first:mt-0;
+  }
+  .docs-prose :where(h3):not(:where(.not-prose *)) {
+    @apply mt-8 mb-3 text-lg font-semibold tracking-tight text-zinc-950;
+  }
+  .docs-prose :where(a):not(:where(.not-prose *, h2 *)) {
+    @apply font-medium text-zinc-950 underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-zinc-950;
+  }
+  .docs-prose :where(ul):not(:where(.not-prose *)) {
+    @apply list-disc space-y-2 pl-5 marker:text-zinc-400;
+  }
+  .docs-prose :where(ol):not(:where(.not-prose *)) {
+    @apply list-decimal space-y-2 pl-5 marker:text-zinc-400;
+  }
+  .docs-prose :where(strong):not(:where(.not-prose *)) {
+    @apply font-semibold text-zinc-900;
+  }
+  .docs-prose :where(:not(pre) > code):not(:where(.not-prose *)) {
+    @apply rounded-md bg-zinc-100 px-1.5 py-0.5 font-mono text-[0.85em] text-zinc-800;
+  }
+
+  /* Live previews sit on a faint dot grid */
+  .preview-canvas {
+    background-color: #fff;
+    background-image: radial-gradient(circle, rgb(228 228 231) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+}

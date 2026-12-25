@@ -1,11 +1,6 @@
-import Examples from "@/components/Shared/Pages/Examples/Examples";
+import { redirect } from "next/navigation";
 
-const ExamplePage = () => {
-  return (
-    <div className="mx-auto max-w-7xl px-6 py-4">
-      <Examples />
-    </div>
-  );
-};
-
-export default ExamplePage;
+// Old URL: examples now live under /docs/examples
+export default function ExamplesPage() {
+  redirect("/docs/examples/input-field");
+}

@@ -1,3 +1,5 @@
+"use client";
+
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { AppForm } from "@/components/app-form/app-form";
 import AppCheckbox from "@/components/app-form/fields/app-checkbox";

@@ -1,3 +1,5 @@
+"use client";
+
 import { AppForm } from "@/components/app-form/app-form";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
