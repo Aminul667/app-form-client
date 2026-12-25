@@ -76,6 +76,6 @@ diff -r app-form/template/components/app-form app-form-client/src/components/app
 
 Also keep up to date by hand:
 
-- **`src/lib/docs.ts`:** each component's shadcn/ui dependencies, props and defaults mirror `app-form/src/component-registry.ts` and `app-form.types.ts`. A new component needs an entry there and a demo in `src/components/docs/demos/` (registered in its `index.ts`).
+- **`src/lib/docs.ts`:** each component's shadcn/ui dependencies, props and defaults mirror `app-form/src/component-registry.ts` and the props declared in each field file. A new component needs an entry there and a demo in `src/components/docs/demos/` (registered in its `index.ts`).
 - **Component demos:** the Code tab reads each demo file's source at build time, so preview and code can't drift apart.
 - **Examples:** each example's source appears twice, in `<Name>.tsx` (rendered) and as a string in `<Name>Code.tsx` (displayed). Update both when changing an example.

@@ -1,5 +1,5 @@
 // Content for the docs site: navigation, component metadata and props tables.
-// Keep in step with app-form's component-registry.ts and app-form.types.ts.
+// Keep in step with app-form's component-registry.ts and the props in each field file.
 
 export type PropDoc = {
   name: string;
@@ -67,9 +67,9 @@ const placeholder = (def?: string): PropDoc => ({
 });
 const options = (what = "options"): PropDoc => ({
   name: "options",
-  type: "Option<TValue>[]",
+  type: "{ label: string; value: TValue }[]",
   required: true,
-  description: `The ${what} to choose from, as \`{ label, value }\` objects.`,
+  description: `The ${what} to choose from.`,
 });
 const parseValue: PropDoc = {
   name: "parseValue",

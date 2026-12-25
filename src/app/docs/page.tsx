@@ -73,7 +73,7 @@ export default function IntroductionPage() {
         <li>
           <strong>Add a field</strong> with{" "}
           <code>npx app-form add app-date-picker</code>. The CLI copies it, along
-          with the shared <code>AppForm</code> wrapper and types.
+          with the shared <code>AppForm</code> wrapper.
         </li>
         <li>
           <strong>Add the shadcn/ui pieces it uses.</strong> The CLI prints the

@@ -10,7 +10,6 @@ export const metadata: Metadata = {
 };
 
 const addOutput = `✅ Installed: components/app-form/app-form.tsx
-✅ Installed: components/app-form/app-form.types.ts
 ✅ Installed: components/app-form/fields/app-date-picker.tsx
 ⚠️ Requires external dependencies: lucide-react
 👉 Run: npm install lucide-react
@@ -23,7 +22,6 @@ const addOutput = `✅ Installed: components/app-form/app-form.tsx
    npx shadcn@latest add popover calendar label`;
 
 const skippedOutput = `✔ Up to date: components/app-form/app-form.tsx
-✔ Up to date: components/app-form/app-form.types.ts
 ⚠️ Skipped (exists, differs): components/app-form/fields/app-date-picker.tsx
 
 ⚠️ 1 existing file differs from this version of app-form and was kept.
@@ -64,7 +62,7 @@ export default function CliPage() {
       <H2 id="add">add</H2>
       <p>
         Copies one or more fields into your project, plus the shared{" "}
-        <code>app-form.tsx</code> and <code>app-form.types.ts</code> they need.
+        <code>app-form.tsx</code> if you don&apos;t have it yet.
         All names are checked before anything is copied.
       </p>
       <CommandTabs command="npx app-form@latest add app-input-field app-date-picker" />
@@ -94,8 +92,13 @@ export default function CliPage() {
       <Callout title="Commit first">
         <p>
           <code>--overwrite</code> replaces every file that differs, including
-          the shared <code>app-form.tsx</code> and types. Local edits to those
-          files are lost.
+          the shared <code>app-form.tsx</code>. Local edits to those files are
+          lost.
+        </p>
+        <p>
+          If your project has an <code>app-form.types.ts</code> from version
+          2.6.0 or earlier, keep it until every field is updated and nothing
+          imports it. New fields contain their own types.
         </p>
       </Callout>
 
